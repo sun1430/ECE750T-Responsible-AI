@@ -1,6 +1,6 @@
 # Context-Isolated Perspective Synthesis for Quantum State Preparation
 
-**ECE 750T — Responsible AI | University of Waterloo | Fall 2026**
+**ECE 750T — Responsible AI **
 
 This repository contains the prompts, 40-task quantum state preparation benchmark, final model-generated circuits, and deterministic evaluation code for the study **“Does Context-Isolated Perspective Synthesis Improve LLM Reasoning?”**
 
@@ -265,8 +265,5 @@ No statistical significance or accuracy benefit from cross-project synthesis is 
 
 ## 10. AI tool use
 
-ChatGPT was used to help design and format the benchmark and prompts, generate the four perspective analyses and three final synthesis outputs, assist with validation and statistical reporting, and draft/edit research materials. Quantum circuits were evaluated using the included deterministic Python/NumPy simulator; the reference oracle was **not** shown to the evaluated model chats.
+ChatGPT was used to generate the four perspective analyses and three final synthesis outputs. Quantum circuits were evaluated using the included deterministic Python/NumPy simulator; the reference oracle was **not** shown to the evaluated model chats.
 
----
-
-*Repository owner: [sun1430](https://github.com/sun1430). This README documents the archived 40-task study; no repository URL is asserted until the repository is published.*
