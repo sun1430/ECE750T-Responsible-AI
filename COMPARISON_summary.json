@@ -1,0 +1,43 @@
+{
+  "total_questions": 40,
+  "accuracy": {
+    "AA": {
+      "correct": 38,
+      "total": 40,
+      "accuracy": 0.95
+    },
+    "AB": {
+      "correct": 37,
+      "total": 40,
+      "accuracy": 0.925
+    },
+    "BA": {
+      "correct": 38,
+      "total": 40,
+      "accuracy": 0.95
+    }
+  },
+  "paired_tests": {
+    "AB_vs_AA": {
+      "a_only_correct": 0,
+      "b_only_correct": 1,
+      "discordant_n": 1,
+      "accuracy_difference": -0.025,
+      "mcnemar_exact_two_sided_p": 1.0
+    },
+    "BA_vs_AA": {
+      "a_only_correct": 1,
+      "b_only_correct": 1,
+      "discordant_n": 2,
+      "accuracy_difference": 0.0,
+      "mcnemar_exact_two_sided_p": 1.0
+    },
+    "AB_vs_BA": {
+      "a_only_correct": 1,
+      "b_only_correct": 2,
+      "discordant_n": 3,
+      "accuracy_difference": -0.025,
+      "mcnemar_exact_two_sided_p": 1.0
+    }
+  }
+}

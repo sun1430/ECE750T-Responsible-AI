@@ -1,0 +1,2408 @@
+{
+  "QSP-031": [
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "T",
+      "qubits": [
+        2
+      ]
+    }
+  ],
+  "QSP-032": [
+    {
+      "gate": "X",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "S",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "S",
+      "qubits": [
+        3
+      ]
+    }
+  ],
+  "QSP-033": [
+    {
+      "gate": "X",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        4
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "T",
+      "qubits": [
+        4
+      ]
+    }
+  ],
+  "QSP-034": [
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        1
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "S",
+      "qubits": [
+        3
+      ]
+    }
+  ],
+  "QSP-035": [
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "T",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        1
+      ],
+      "angle": -2.356194490192345
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        4
+      ]
+    }
+  ],
+  "QSP-036": [
+    {
+      "gate": "X",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    }
+  ],
+  "QSP-037": [
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        3
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        3
+      ],
+      "angle": -1.5707963267948966
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        4,
+        3
+      ]
+    }
+  ],
+  "QSP-038": [
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        1
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        1
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        1
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    }
+  ],
+  "QSP-039": [
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "T",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        3
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        2,
+        3
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        2,
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        1
+      ]
+    }
+  ],
+  "QSP-040": [
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        4
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        0,
+        4
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        0,
+        2
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        2,
+        1
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        2,
+        3
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        3,
+        4
+      ]
+    }
+  ],
+  "QSP-041": [
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "T",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": -2.356194490192345
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        0
+      ]
+    }
+  ],
+  "QSP-042": [
+    {
+      "gate": "RY",
+      "qubits": [
+        1
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": -2.356194490192345
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        2
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        2,
+        1
+      ]
+    },
+    {
+      "gate": "S",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "S",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        3
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        0
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    },
+    {
+      "gate": "S",
+      "qubits": [
+        3
+      ]
+    }
+  ],
+  "QSP-043": [
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": -2.356194490192345
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        2,
+        1
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        4,
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        3
+      ],
+      "angle": -1.5707963267948966
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        0
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        3,
+        0
+      ]
+    }
+  ],
+  "QSP-044": [
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "T",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        0,
+        1
+      ]
+    }
+  ],
+  "QSP-045": [
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    },
+    {
+      "gate": "S",
+      "qubits": [
+        2
+      ]
+    }
+  ],
+  "QSP-046": [
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": -2.356194490192345
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        4
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "T",
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        4,
+        0
+      ]
+    }
+  ],
+  "QSP-047": [
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        0
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "S",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        0
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        1,
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        2,
+        0
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        2,
+        0
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        2,
+        1
+      ]
+    }
+  ],
+  "QSP-048": [
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "S",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        3
+      ],
+      "angle": -2.356194490192345
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        0,
+        3
+      ]
+    }
+  ],
+  "QSP-049": [
+    {
+      "gate": "X",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        3
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        4,
+        3
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        3
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        4,
+        3
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        3
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        2,
+        3
+      ]
+    }
+  ],
+  "QSP-050": [
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        0,
+        2
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        0,
+        2
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        2
+      ],
+      "angle": -2.356194490192345
+    }
+  ],
+  "QSP-051": [
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        1
+      ],
+      "angle": -2.356194490192345
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        2,
+        3
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        1,
+        2
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        1,
+        2
+      ]
+    }
+  ],
+  "QSP-052": [
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        1
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        0
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        2
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        4
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        4
+      ]
+    }
+  ],
+  "QSP-053": [
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        2
+      ],
+      "angle": -2.356194490192345
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        2,
+        1
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        2,
+        1
+      ]
+    }
+  ],
+  "QSP-054": [
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": -2.356194490192345
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        3
+      ],
+      "angle": -2.356194490192345
+    }
+  ],
+  "QSP-055": [
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        2
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        2,
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        0
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        3
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "S",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        4,
+        3
+      ]
+    },
+    {
+      "gate": "T",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "T",
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        1,
+        2
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        2,
+        3
+      ]
+    }
+  ],
+  "QSP-056": [
+    {
+      "gate": "RY",
+      "qubits": [
+        1
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        0
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": 0.7853981633974483
+    }
+  ],
+  "QSP-057": [
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        0
+      ],
+      "angle": -2.356194490192345
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        3
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        3
+      ],
+      "angle": -1.5707963267948966
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    }
+  ],
+  "QSP-058": [
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "T",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        3
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        4
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        4
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        2,
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        2
+      ]
+    }
+  ],
+  "QSP-059": [
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        0
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        1
+      ],
+      "angle": -1.5707963267948966
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        0
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        2
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        2
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    }
+  ],
+  "QSP-060": [
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        1
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        1
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    }
+  ],
+  "QSP-061": [
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        1
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        0
+      ]
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        3
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "gate": "T",
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        3,
+        4
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        1,
+        2
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    }
+  ],
+  "QSP-062": [
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "S",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        2
+      ],
+      "angle": -2.356194490192345
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        1,
+        2
+      ]
+    }
+  ],
+  "QSP-063": [
+    {
+      "gate": "X",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        1
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        2
+      ],
+      "angle": -1.5707963267948966
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        2,
+        3
+      ]
+    }
+  ],
+  "QSP-064": [
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        0
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        1
+      ],
+      "angle": -1.5707963267948966
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        1
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        2
+      ],
+      "angle": -1.5707963267948966
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        2,
+        1
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        4
+      ]
+    }
+  ],
+  "QSP-065": [
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        0,
+        1
+      ]
+    }
+  ],
+  "QSP-066": [
+    {
+      "gate": "RY",
+      "qubits": [
+        1
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        1,
+        2
+      ]
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        2,
+        3
+      ]
+    }
+  ],
+  "QSP-067": [
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        2,
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        1
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        1,
+        2
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        3
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        4
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        4
+      ]
+    }
+  ],
+  "QSP-068": [
+    {
+      "gate": "X",
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "Z",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        2
+      ]
+    }
+  ],
+  "QSP-069": [
+    {
+      "gate": "RY",
+      "qubits": [
+        1
+      ],
+      "angle": 2.356194490192345
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        0
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        1
+      ],
+      "angle": -1.5707963267948966
+    },
+    {
+      "gate": "S",
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        2,
+        1
+      ]
+    },
+    {
+      "gate": "RZ",
+      "qubits": [
+        1
+      ],
+      "angle": -1.5707963267948966
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        1,
+        0
+      ]
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        2,
+        1
+      ]
+    },
+    {
+      "gate": "H",
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        2
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        2
+      ]
+    },
+    {
+      "gate": "T",
+      "qubits": [
+        2
+      ]
+    }
+  ],
+  "QSP-070": [
+    {
+      "gate": "RY",
+      "qubits": [
+        0
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "X",
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        3
+      ],
+      "angle": -0.7853981633974483
+    },
+    {
+      "gate": "CX",
+      "qubits": [
+        3,
+        4
+      ]
+    },
+    {
+      "gate": "RY",
+      "qubits": [
+        4
+      ],
+      "angle": 0.7853981633974483
+    },
+    {
+      "gate": "CZ",
+      "qubits": [
+        3,
+        4
+      ]
+    },
+    {
+      "gate": "T",
+      "qubits": [
+        3
+      ]
+    }
+  ]
+}

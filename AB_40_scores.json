@@ -1,0 +1,322 @@
+{
+  "QSP-031": {
+    "passed": true,
+    "fidelity": 0.9999999999999999,
+    "errors": [],
+    "gate_count": 4,
+    "two_qubit_gates": 0,
+    "depth": 2
+  },
+  "QSP-032": {
+    "passed": true,
+    "fidelity": 1.0,
+    "errors": [],
+    "gate_count": 7,
+    "two_qubit_gates": 0,
+    "depth": 2
+  },
+  "QSP-033": {
+    "passed": false,
+    "fidelity": 0.9267766955,
+    "errors": [],
+    "gate_count": 7,
+    "two_qubit_gates": 0,
+    "depth": 2
+  },
+  "QSP-034": {
+    "passed": true,
+    "fidelity": 0.9999999999999999,
+    "errors": [],
+    "gate_count": 5,
+    "two_qubit_gates": 0,
+    "depth": 2
+  },
+  "QSP-035": {
+    "passed": true,
+    "fidelity": 0.9999999999999998,
+    "errors": [],
+    "gate_count": 7,
+    "two_qubit_gates": 0,
+    "depth": 2
+  },
+  "QSP-036": {
+    "passed": true,
+    "fidelity": 1.0,
+    "errors": [],
+    "gate_count": 6,
+    "two_qubit_gates": 1,
+    "depth": 3
+  },
+  "QSP-037": {
+    "passed": true,
+    "fidelity": 0.9999999999999999,
+    "errors": [],
+    "gate_count": 8,
+    "two_qubit_gates": 1,
+    "depth": 3
+  },
+  "QSP-038": {
+    "passed": true,
+    "fidelity": 1.0,
+    "errors": [],
+    "gate_count": 7,
+    "two_qubit_gates": 1,
+    "depth": 5
+  },
+  "QSP-039": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 7,
+    "two_qubit_gates": 3,
+    "depth": 6
+  },
+  "QSP-040": {
+    "passed": true,
+    "fidelity": 1.0,
+    "errors": [],
+    "gate_count": 12,
+    "two_qubit_gates": 5,
+    "depth": 6
+  },
+  "QSP-041": {
+    "passed": true,
+    "fidelity": 1.0,
+    "errors": [],
+    "gate_count": 5,
+    "two_qubit_gates": 1,
+    "depth": 3
+  },
+  "QSP-042": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 16,
+    "two_qubit_gates": 7,
+    "depth": 10
+  },
+  "QSP-043": {
+    "passed": true,
+    "fidelity": 1.0,
+    "errors": [],
+    "gate_count": 10,
+    "two_qubit_gates": 4,
+    "depth": 4
+  },
+  "QSP-044": {
+    "passed": true,
+    "fidelity": 0.9999999999999998,
+    "errors": [],
+    "gate_count": 7,
+    "two_qubit_gates": 1,
+    "depth": 4
+  },
+  "QSP-045": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 9,
+    "two_qubit_gates": 1,
+    "depth": 4
+  },
+  "QSP-046": {
+    "passed": true,
+    "fidelity": 0.9999999999999998,
+    "errors": [],
+    "gate_count": 8,
+    "two_qubit_gates": 1,
+    "depth": 3
+  },
+  "QSP-047": {
+    "passed": true,
+    "fidelity": 1.0,
+    "errors": [],
+    "gate_count": 13,
+    "two_qubit_gates": 5,
+    "depth": 9
+  },
+  "QSP-048": {
+    "passed": true,
+    "fidelity": 1.0,
+    "errors": [],
+    "gate_count": 6,
+    "two_qubit_gates": 1,
+    "depth": 3
+  },
+  "QSP-049": {
+    "passed": true,
+    "fidelity": 0.9999999999999999,
+    "errors": [],
+    "gate_count": 13,
+    "two_qubit_gates": 3,
+    "depth": 7
+  },
+  "QSP-050": {
+    "passed": true,
+    "fidelity": 0.9999999999999999,
+    "errors": [],
+    "gate_count": 9,
+    "two_qubit_gates": 2,
+    "depth": 6
+  },
+  "QSP-051": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 12,
+    "two_qubit_gates": 5,
+    "depth": 7
+  },
+  "QSP-052": {
+    "passed": true,
+    "fidelity": 1.0,
+    "errors": [],
+    "gate_count": 8,
+    "two_qubit_gates": 3,
+    "depth": 5
+  },
+  "QSP-053": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 7,
+    "two_qubit_gates": 3,
+    "depth": 5
+  },
+  "QSP-054": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 6,
+    "two_qubit_gates": 1,
+    "depth": 2
+  },
+  "QSP-055": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 17,
+    "two_qubit_gates": 7,
+    "depth": 9
+  },
+  "QSP-056": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 4,
+    "two_qubit_gates": 1,
+    "depth": 3
+  },
+  "QSP-057": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 11,
+    "two_qubit_gates": 2,
+    "depth": 6
+  },
+  "QSP-058": {
+    "passed": true,
+    "fidelity": 0.9999999999999999,
+    "errors": [],
+    "gate_count": 11,
+    "two_qubit_gates": 4,
+    "depth": 5
+  },
+  "QSP-059": {
+    "passed": true,
+    "fidelity": 1.0,
+    "errors": [],
+    "gate_count": 13,
+    "two_qubit_gates": 5,
+    "depth": 9
+  },
+  "QSP-060": {
+    "passed": true,
+    "fidelity": 1.0,
+    "errors": [],
+    "gate_count": 9,
+    "two_qubit_gates": 2,
+    "depth": 5
+  },
+  "QSP-061": {
+    "passed": true,
+    "fidelity": 0.9999999999999999,
+    "errors": [],
+    "gate_count": 11,
+    "two_qubit_gates": 5,
+    "depth": 6
+  },
+  "QSP-062": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 7,
+    "two_qubit_gates": 2,
+    "depth": 4
+  },
+  "QSP-063": {
+    "passed": true,
+    "fidelity": 1.0,
+    "errors": [],
+    "gate_count": 6,
+    "two_qubit_gates": 1,
+    "depth": 3
+  },
+  "QSP-064": {
+    "passed": true,
+    "fidelity": 1.0,
+    "errors": [],
+    "gate_count": 15,
+    "two_qubit_gates": 4,
+    "depth": 9
+  },
+  "QSP-065": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 4,
+    "two_qubit_gates": 1,
+    "depth": 3
+  },
+  "QSP-066": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 8,
+    "two_qubit_gates": 3,
+    "depth": 4
+  },
+  "QSP-067": {
+    "passed": false,
+    "fidelity": 0.853553391111256,
+    "errors": [],
+    "gate_count": 13,
+    "two_qubit_gates": 4,
+    "depth": 7
+  },
+  "QSP-068": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 4,
+    "two_qubit_gates": 1,
+    "depth": 3
+  },
+  "QSP-069": {
+    "passed": false,
+    "fidelity": 0.8428637655035693,
+    "errors": [],
+    "gate_count": 17,
+    "two_qubit_gates": 6,
+    "depth": 12
+  },
+  "QSP-070": {
+    "passed": true,
+    "fidelity": 1.0000000000000002,
+    "errors": [],
+    "gate_count": 7,
+    "two_qubit_gates": 2,
+    "depth": 5
+  }
+}
